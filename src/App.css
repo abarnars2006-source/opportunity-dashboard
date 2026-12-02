@@ -1,0 +1,176 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f5fa;
+  color: #20243a;
+}
+
+.dashboard {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.header {
+  background: #292d68;
+  color: white;
+  padding: 35px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+.header p {
+  margin: 0;
+  color: #e1e3ff;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.controls label {
+  font-weight: bold;
+}
+
+.controls input,
+.controls select {
+  padding: 12px;
+  border: 1px solid #ccd0dc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.controls input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0000000d;
+}
+
+.category {
+  background: #e8e9ff;
+  color: #393b91;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.card h3 {
+  margin-top: 20px;
+}
+
+.card p {
+  color: #666;
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button {
+  background: #393b91;
+  color: white;
+  border: none;
+  padding: 11px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #25275e;
+}
+
+.save-button {
+  background: #f0efff;
+  color: #393b91;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #ed9c35;
+  outline-offset: 3px;
+}
+
+.saved-section,
+.detail {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 30px;
+}
+
+.empty {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+@media (max-width: 700px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard {
+    padding: 15px;
+  }
+
+  .header {
+    padding: 25px;
+  }
+
+  .controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .controls input,
+  .controls select {
+    width: 100%;
+  }
+}
