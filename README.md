@@ -60,3 +60,9 @@ npm run dev
 
 ## Conclusion
 Opportunity Hub provides a simple and user-friendly platform for students to discover, explore, and save opportunities. The project was developed using React and Vite with responsive design and LocalStorage support.
+
+## Project Demo Video
+
+Watch Opportunity Hub Demo
+https://drive.google.com/file/d/1HhTSrT0Dxe-TaJi4HBdMJZsTYfS6dQVX/view?usp=sharin
+
